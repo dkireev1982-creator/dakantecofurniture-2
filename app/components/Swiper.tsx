@@ -22,7 +22,7 @@ export default function Carousel({
   spaceBetween = 45,
 }: CarouselProps) {
   // Реф для хранения экземпляра свайпера, чтобы управлять им из наших кнопок
-  const swiperRef = useRef<SwiperType>();
+  const swiperRef = useRef<SwiperType | null>(null);
 
   return (
     <div className="relative w-full">
